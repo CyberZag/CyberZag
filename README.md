@@ -40,18 +40,21 @@ Everything below was done in lab environments. I do not claim paid SOC, paid net
 - Cloud: Azure and AWS lab resources.
 - In progress: Python and KQL. Microsoft Sentinel and Defender experience is cyber-range only.
 
-## Featured project
+## Projects
 
-Trading Account Security Monitor (lab, synthetic data): https://github.com/CyberZag/trading-account-security-monitor
+- trading-account-security-monitor (lab, synthetic data): https://github.com/CyberZag/trading-account-security-monitor
 
-A Python project that runs five detections over fabricated sign-in, order and account-change data: impossible travel, MFA fatigue, a risky account change after a flagged login, a cancel-ratio anomaly, and an after-hours order burst. It produces case notes and a Streamlit dashboard. It is not a live monitor and not a trading product.
+  A Python project that runs five detections over fabricated sign-in, order and account-change data: impossible travel, MFA fatigue, a risky account change after a flagged login, a cancel-ratio anomaly, and an after-hours order burst. It produces case notes and a Streamlit dashboard. It is not a live monitor and not a trading product.
+
+- azure-security-labs (lab, mock mode): https://github.com/CyberZag/azure-security-labs
+- windows-domain-helpdesk-lab (in progress): https://github.com/CyberZag/windows-domain-helpdesk-lab
+- small-office-network-lab (in progress): https://github.com/CyberZag/small-office-network-lab
+
+Portfolio: https://cyberzag.github.io
 
 ## Other repositories
 
-- Azure Security Labs (lab, mock mode): https://github.com/CyberZag/azure-security-labs
 - SOC authentication triage lab (lab, synthetic data): https://github.com/CyberZag/101-cybersecurity-analyst
-
-(Add the Windows/AD, network and Linux lab write-ups here as they are published.)
 
 ## Background
 
