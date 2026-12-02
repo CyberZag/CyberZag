@@ -1,43 +1,63 @@
-# Zagros Saeedi | CyberZag
+# Zagros Saeedi
 
-**Cybersecurity Analyst diploma student in Toronto | SOC and identity-security learning portfolio**
+Toronto, Ontario. Canadian citizen. No work visa needed. Available for daytime work now; full-time from December 18, 2026.
 
-[LinkedIn](https://www.linkedin.com/in/zagros-saeedi-263638257/)
+## Looking for
 
-## What I am looking for
+Junior IT support, service desk, desktop support, junior systems administrator, network technician and support roles, and junior security-support roles in the Greater Toronto Area. I will commute in the GTA. Remote only if the job allows work from Ontario.
 
-An entry-level opportunity in **security operations, identity/access support, or IT support with security exposure**. I am based in **Toronto, Ontario** and am focusing on Toronto/GTA positions with a workable commute, or remote positions that allow work from Ontario.
+## Certifications (all passed)
 
-My background includes client-facing coaching, team coordination and independent trading. I am building a technical foundation through cybersecurity study and educational projects. This portfolio is **lab work, not a claim of professional SOC or production incident-response experience**.
+- CompTIA A+
+- CompTIA Network+
+- CompTIA Security+
+- CompTIA CySA+
+- CompTIA Linux+
+- CompTIA Cloud+
+- Microsoft Azure Administrator Associate (AZ-104)
 
 ## Education
 
-**Cybersecurity Analyst Diploma — Canadian Business College, Toronto, Ontario**  
-Expected completion: **December 2026**
+- NACC Cybersecurity Analyst Diploma, Canadian Business College, Toronto. Expected completion December 18, 2026.
+- Honours BSc, Kinesiology and Health Science, minor in Business, York University, March 2023.
 
-## Start here
+## What I can do on day one
 
-| Project | What a reviewer can inspect | Evidence boundary |
-|---|---|---|
-| [Trading Account Security Monitor](https://github.com/CyberZag/trading-account-security-monitor) | Python detection rules, synthetic telemetry, case correlation, Markdown reports and a Streamlit dashboard. | The committed demo documents six alerts and five cases on fabricated data. It does not monitor real trading accounts or generate trading advice. |
-| [SOC Authentication Triage Lab](https://github.com/CyberZag/101-cybersecurity-analyst/tree/main/01-soc-alert-triage-lab) | Input validation, UTC normalization, three authentication-pattern rules, regression tests, structured findings and an analyst report. | AI-assisted implementation. Recorded assistant test evidence is separate from my own learner reproduction. Sentinel queries are drafts, not tenant-validated detections. |
-| [Asset Lifecycle and Support Ticket Lab](https://github.com/CyberZag/learn-cybersecurity-with-projects/tree/main/labs/asset-lifecycle) | Offline inventory and ticket workflow, approval and stale-state checks, synthetic fixtures, ten automated tests and an investigation runbook. | AI-assisted resource; published assistant test results are separate from personal learner practice. No real device or account changes. |
-| [Azure Security Labs](https://github.com/CyberZag/azure-security-labs) | Entra ID review tooling, Activity Log analysis and educational KQL examples. | Review each artifact's mock-data mode and validation notes; repository contents alone do not establish a live Azure deployment. |
-| [Sentinel, SOAR and Identity Defense](https://github.com/CyberZag/azure-sentinel-soar-identity-defense) | Draft detection queries, automation designs and a simulated incident-response runbook. | Educational designs and simulation; environment-specific validation remains necessary. |
+- Take a ticket, work it, and write down what I did so the next person can follow it.
+- Account and password issues. Windows. Active Directory users, groups and Group Policy (lab). DNS and DHCP faults. Basic routing and VPN faults.
+- Linux users, permissions and services (lab).
+- Review a vulnerability scan and write up the findings (lab).
+- Write a clear ticket and a clear escalation.
 
-## Certifications
+## Lab work (labs, not employment)
 
-CompTIA **Security+**, **Network+**, **A+**, **Linux+**, **Cloud+**  
-Microsoft Certified: **Azure Administrator Associate (AZ-104)**
+Everything below was done in lab environments. I do not claim paid SOC, paid network-administration or production incident-response experience.
 
-## Current learning focus
+- Networking: VLANs and trunks, DHCP, DNS, remote-access VPN, Cisco IOS, pfSense, Wireshark, Nmap.
+- Windows: Active Directory, Group Policy, NTFS permissions.
+- Linux: users and permissions, systemd, SELinux, OpenSSL, a Bash backup script, Git.
+- Security: Greenbone vulnerability scans, Burp Suite, IOC notes.
+- Cloud: Azure and AWS lab resources.
+- In progress: Python and KQL. Microsoft Sentinel and Defender experience is cyber-range only.
 
-Authentication-log analysis, clear incident documentation, Python, networking and Linux fundamentals, Microsoft Sentinel/KQL concepts, and Azure/Entra ID security concepts.
+## Featured project
 
-## How this portfolio is presented
+Trading Account Security Monitor (lab, synthetic data): https://github.com/CyberZag/trading-account-security-monitor
 
-Projects distinguish synthetic examples, actual test output, AI assistance, and unvalidated drafts. The accompanying exercises provide a way to reproduce results, make changes, and explain the design and its limitations; repository publication alone does not establish personal completion. No customer data, credentials, fabricated incidents or backdated evidence belong here.
+A Python project that runs five detections over fabricated sign-in, order and account-change data: impossible travel, MFA fatigue, a risky account change after a flagged login, a cancel-ratio anomaly, and an after-hours order burst. It produces case notes and a Streamlit dashboard. It is not a live monitor and not a trading product.
 
----
+## Other repositories
 
-**Toronto, Ontario · Open to relevant entry-level opportunities**
+- Azure Security Labs (lab, mock mode): https://github.com/CyberZag/azure-security-labs
+- SOC authentication triage lab (lab, synthetic data): https://github.com/CyberZag/101-cybersecurity-analyst
+
+(Add the Windows/AD, network and Linux lab write-ups here as they are published.)
+
+## Background
+
+Before IT: head coach at F45 Training in Toronto (December 2021 to October 2025), where I ran shift operations, staff training, safety and written escalations, and recovered unhappy customers. Co-owner of Aveena Cosmetic (2021 to 2023): inventory, purchasing, budgeting and supplier follow-up. I trade my own account independently; that is separate from my IT work.
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/zagros-saeedi-263638257/
+Email: zagrossaeedi74@gmail.com
