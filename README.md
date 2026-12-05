@@ -21,7 +21,7 @@ I build and secure Windows, network, and cloud environments, with a focus on det
 - [windows-domain-helpdesk-lab](https://github.com/CyberZag/windows-domain-helpdesk-lab): tiered Active Directory, Group Policy hardening, PowerShell joiner/mover/leaver.
 - [warehouse-network-lab](https://github.com/CyberZag/warehouse-network-lab): 10-VLAN segmented network, pfSense, Cisco IOS hardening.
 - [azure-security-labs](https://github.com/CyberZag/azure-security-labs): Entra ID review and Sentinel KQL, mock mode.
-- [trading-account-security-monitor](https://github.com/CyberZag/trading-account-security-monitor): account-takeover detections on synthetic data, Streamlit.
+- [account-security-detections-lab](https://github.com/CyberZag/account-security-detections-lab): account-security detections on synthetic data, Streamlit.
 
 ## Education
 
