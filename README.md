@@ -8,9 +8,11 @@ I build and secure Windows, network, and cloud environments, with a focus on det
 
 - CompTIA Security+
 - CompTIA CySA+
+- CompTIA PenTest+
 - CompTIA Network+
 - CompTIA Linux+
 - CompTIA Cloud+
+- CompTIA Project+
 - CompTIA A+
 - Microsoft Certified: Azure Administrator Associate (AZ-104)
 
